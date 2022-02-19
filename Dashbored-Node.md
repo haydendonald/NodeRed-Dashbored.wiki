@@ -1,6 +1,13 @@
 # The Dashbored Node
 Is a "website" served which contains pages, and widgets.
 
+### Options
+* `headerImage`: The image "logo" to display in the header
+* `headerText`: The text to display in the header
+* `showClock`: Should the clock be shown in the header (`yes, no`)
+* `showWeather`: Should the weather information be shown in the header (`yes, no`)
+* `navMode`: Where should the navigation bar be generated. (`top, left, bottom`)
+
 ### Widget
 Is an element that can be added to a dashbored or dashboreds which automatically generates itself on the dashbored.
 
