@@ -14,6 +14,7 @@ Is an element that can be added to a dashbored or dashboreds which automatically
 `<widget id=""></widget>`
 * `id`: the id of the widget node in NodeRed
 * `locked-access`: Should this be accessible if the dashbored is locked (`"yes", "no", "password"`) [Not implemented]
+* `always-password`: This will always ask for password regardless of the lock status (`"yes", "no"`)
 * `ask`: When clicked should it ask before proceeding (`"yes", "no"`) [Not implemented]
 * `ask-text`: The text displayed in the ask popup [Not implemented]
 
