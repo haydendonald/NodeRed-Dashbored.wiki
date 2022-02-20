@@ -1,4 +1,4 @@
-# The Dashbored Node
+# The Dashbored
 Is a "website" served which contains pages, and widgets.
 
 ### Options
