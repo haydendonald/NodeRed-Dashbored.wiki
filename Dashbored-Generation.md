@@ -1,8 +1,13 @@
 # Simplified Process
 To generate the dashbored the process is as follows:
 1. Original HTML is loaded from `index.html`
-2. The basic event handlers are added to the `onload` script which sets up the event handlers and other functions
+2. The HTML specific items are generated
+3. The dashbored HTML and CSS is added
+4. The pages in the dashbored are generated along with the widgets
+5. The page is finalised and sent to the client
+6. The websocket is opened by the client
 
+It is expected that the widgets will populate their initial values during the generation stage and will accept updates via the websocket.
 
 # Web Utility Functions
 The following functions can be utilized within the dashbored
