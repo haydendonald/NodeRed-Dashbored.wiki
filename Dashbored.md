@@ -24,4 +24,5 @@ Is a page within a dashbored with a button on the navigation bar which contains 
 * `name`: The name of the page, this is displayed in the navigation menu
 * `icon`: The icon of the page, this is also displayed in the navigation menu (Icons are from [Font Awesome v5](https://fontawesome.com/v5/search))
 * `navigation-visibility`: Should this be visible in the navigation menu (`"yes", "no"`)
-* `locked-access`: Should this be accessible if the dashbored is locked (`"yes", "no", "password"`) [Not implemented]
+* `locked-access`: Should this be accessible if the dashbored is locked (`"yes", "no", "password"`)
+* `always-password`: This will always ask for password regardless of the lock status (`"yes", "no"`)
