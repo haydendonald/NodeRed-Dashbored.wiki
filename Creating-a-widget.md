@@ -4,6 +4,62 @@ The following guide will explain how to build a widget for the NodeRed Dashbored
 * Each widget is contained within a node module in the `widgets` folder.
 * To include a widget in the project it needs to be added to the `widgets/widgets.js` file with the correct structure specified below.
 
+## Useful Methods
+## `sendToFlow: function(msg)`
+Can be called to send a message to the NodeRed flow
+## `sendToDashbored: function(id, payload)`
+Can be called to send a message to the dashbored
+* `id`
+The node id to send the message to (can use node.id)
+* `payload`
+The message object to send
+## `setValue: function(name, value)`
+Set a value
+## `getValue: function(name): returns value`
+Get a value
+## `util.generateTag: function(id, tagName, name, innerHTML, attributes): returns string`
+Generate the HTML required for a DOM element
+* `id`
+The randomly generated HTML id
+* `tagName`
+The tag (eg "h1")
+* `name`
+The name of the element (eg "button")
+* `innerHTML`
+The inner HTML for the element
+* `attributes`
+Any extra attributes to add (eg class, style)
+### `util.generateCSS: function(id, selector, name, css): returns string
+Generate the CSS required to style a DOM element
+* `id`
+The randomly generated HTML id
+* `selector`
+What type of CSS selector (eg ".", "#")
+* `name`
+The element name
+* `css`
+The actual css value (eg "background-color: red")
+## `generateCSSClass: function(id, name): returns string`
+Generate a CSS class name
+* `id`
+The random HTML id
+* `name`
+The CSS class to select
+## `getElement: function(htmlId, elementName): returns htmlElement`
+Get a HTML element
+* `htmlId`
+The randomly generated HTML id
+* `elementName`
+The element to select
+## `generateWidgetActions: function(lockedAccess, alwaysPassword, ask, askText, actionYes, actionNo): returns string`
+Generate the script for widget actions with locked, ask, etc actions.
+* `lockedAccess`: The locked access setting
+* `alwaysPassword`: The alwaysPassword setting
+* `ask`: The ask setting
+* `askText`: The askText setting
+* `actionYes`: The actionYes callback
+* `actionNo`: The actionNo callback
+
 ## Properties / Methods
 The following are the properties / methods relevant to the widget functionality.
 ### `style: object`
@@ -99,18 +155,3 @@ The HTML id for the element
 
 ## `generateScript: function(): returns string`
 Generate any extra scripts to add to the document
-
-# Useful functions callable within a widget
-
-## `sendToFlow: function(msg)`
-Can be called to send a message to the NodeRed flow
-## `sendToDashbored: function(id, payload)`
-Can be called to send a message to the dashbored
-* `id`
-The node id to send the message to (can use node.id)
-* `payload`
-The message object to send
-## `setValue: function(name, value)`
-Set a value
-## `getValue: function(name): returns value`
-Get a value
