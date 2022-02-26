@@ -60,7 +60,7 @@ Generate the script for widget actions with locked, ask, etc actions.
 * `actionYes`: The actionYes callback
 * `actionNo`: The actionNo callback
 
-#### Properties / Methods
+## Properties / Methods
 The following are the properties / methods relevant to the widget functionality.
 ##### `style: object`
 The default styling options for the widget. This effects how the widget is drawn on the dashbored
