@@ -91,3 +91,8 @@ What is the askText value of the widget (specified in the dashbored settings)
 _Hint: util.getElement(htmlId, name) can be used to get an element_
 
 _Hint: util.generateWidgetAction(lockedAccess, alwaysPassword, ask, askText, yesCallback, noCallback) can be used to generate the widget action(s)_
+
+## `generateOnMsg: function(htmlId): returns string` (Required)
+Generate the script to execute when a message comes from NodeRed
+* `htmlId`
+The HTML id for the element
