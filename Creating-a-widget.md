@@ -100,4 +100,17 @@ The HTML id for the element
 ## `generateScript: function(): returns string`
 Generate any extra scripts to add to the document
 
+# Useful functions callable within a widget
 
+## `sendToFlow: function(msg)`
+Can be called to send a message to the NodeRed flow
+## `sendToDashbored: function(id, payload)`
+Can be called to send a message to the dashbored
+* `id`
+The node id to send the message to (can use node.id)
+* `payload`
+The message object to send
+## `setValue: function(name, value)`
+Set a value
+## `getValue: function(name): returns value`
+Get a value
