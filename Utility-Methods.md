@@ -1,0 +1,51 @@
+The following are utility functions available for use.
+
+# In the dashbored
+
+# In the node
+#### `util.generateTag: function(id, tagName, name, innerHTML, attributes): returns string`
+Generate the HTML required for a DOM element
+* `id`
+The randomly generated HTML id
+* `tagName`
+The tag (eg "h1")
+* `name`
+The name of the element (eg "button")
+* `innerHTML`
+The inner HTML for the element
+* `attributes`
+Any extra attributes to add (eg class, style)
+#### `util.generateCSS: function(id, selector, name, css): returns string`
+Generate the CSS required to style a DOM element
+* `id`
+The randomly generated HTML id
+* `selector`
+What type of CSS selector (eg ".", "#")
+* `name`
+The element name
+* `css`
+The actual css value (eg "background-color: red")
+#### `generateCSSClass: function(id, name): returns string`
+Generate a CSS class name
+* `id`
+The random HTML id
+* `name`
+The CSS class to select
+#### `getElement: function(htmlId, elementName): returns htmlElement`
+Get a HTML element
+* `htmlId`
+The randomly generated HTML id
+* `elementName`
+The element to select
+#### `generateWidgetActions: function(lockedAccess, alwaysPassword, ask, askText, actionYes, actionNo): returns string`
+Generate the script for widget actions with locked, ask, etc actions.
+* `lockedAccess`: The locked access setting
+* `alwaysPassword`: The alwaysPassword setting
+* `ask`: The ask setting
+* `askText`: The askText setting
+* `actionYes`: The actionYes callback
+* `actionNo`: The actionNo callback
+#### `randString: function() return string`
+Generate a random string
+#### `formatAMPM: function(date): returns string`
+Format a date object to 12:00 pm
