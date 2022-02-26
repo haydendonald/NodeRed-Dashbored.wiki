@@ -96,3 +96,8 @@ _Hint: util.generateWidgetAction(lockedAccess, alwaysPassword, ask, askText, yes
 Generate the script to execute when a message comes from NodeRed
 * `htmlId`
 The HTML id for the element
+
+## `generateScript: function(): returns string`
+Generate any extra scripts to add to the document
+
+
