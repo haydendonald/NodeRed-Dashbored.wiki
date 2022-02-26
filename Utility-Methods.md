@@ -13,6 +13,26 @@ The function to execute
 Print to the console
 #### `formatAMPM: function(date): returns string`
 Format a date object to 12:00 pm
+#### `hideShowElement: function(id, show, sec=0.2)`
+Hide or show an element
+* `id`
+The id of the element to hide or show
+* `show`
+Should it be shown? true = yes
+* `sec`
+How long should it take to fade in/out
+#### `message: function(type, title, description, closeAfterSec=3)`
+Show a message at the top of the dashbored
+* `type`
+The type of message (`info, error, warning, success`)
+* `title`
+The title of the message
+* `description`
+The description of the message
+* `closeAfterSec`
+How long should the message be open. (`true closes the message, false will not close the message`)
+
+
 
 # In the node
 #### `util.generateTag: function(id, tagName, name, innerHTML, attributes): returns string`
