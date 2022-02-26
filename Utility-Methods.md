@@ -1,6 +1,18 @@
 The following are utility functions available for use.
 
-# In the dashbored
+# In the dashbored (web)
+#### `addOnLoadFunction: function(fn)`
+Add a function to call when the page loads
+* `fn: ()`
+The function to execute
+#### `addOnMsgFunction: function(fn)`
+Add a function to call when a message is received from NodeRed
+* `fn: (msg)`
+The function to execute
+### `print: function(type, message)`
+Print to the console
+#### `formatAMPM: function(date): returns string`
+Format a date object to 12:00 pm
 
 # In the node
 #### `util.generateTag: function(id, tagName, name, innerHTML, attributes): returns string`
