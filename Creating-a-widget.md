@@ -62,19 +62,18 @@ Generate the script for widget actions with locked, ask, etc actions.
 
 ## Properties / Methods
 The following are the properties / methods relevant to the widget functionality.
-#### `style: object`
 The default styling options for the widget. This effects how the widget is drawn on the dashbored
-* `heightMultiplier: number`
+#### `heightMultiplier: number` (required)
 Multiplies the default widget height
-* `widthMultiplier: number`
+#### `widthMultiplier: number` (required)
 Multiplies the default widget height
-* `minWidth: number`
+#### `minWidth: number`
 The minimum width for this widget
-* `minHeight: number`
+#### `minHeight: number`
 The minimum height for this widget
-* `maxWidth: number`
+#### `maxWidth: number`
 The maximum height for this widget
-* `maxHeight: number`
+#### `maxHeight: number`
 The maximum height for this widget
 
 #### `configHTML: string` (required)
