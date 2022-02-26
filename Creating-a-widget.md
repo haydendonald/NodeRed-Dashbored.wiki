@@ -5,19 +5,19 @@ The following guide will explain how to build a widget for the NodeRed Dashbored
 * To include a widget in the project it needs to be added to the `widgets/widgets.js` file with the correct structure specified below.
 
 ## Useful Methods
-## `sendToFlow: function(msg)`
+#### `sendToFlow: function(msg)`
 Can be called to send a message to the NodeRed flow
-## `sendToDashbored: function(id, payload)`
+#### `sendToDashbored: function(id, payload)`
 Can be called to send a message to the dashbored
 * `id`
 The node id to send the message to (can use node.id)
 * `payload`
 The message object to send
-## `setValue: function(name, value)`
+#### `setValue: function(name, value)`
 Set a value
-## `getValue: function(name): returns value`
+#### `getValue: function(name): returns value`
 Get a value
-## `util.generateTag: function(id, tagName, name, innerHTML, attributes): returns string`
+#### `util.generateTag: function(id, tagName, name, innerHTML, attributes): returns string`
 Generate the HTML required for a DOM element
 * `id`
 The randomly generated HTML id
@@ -29,7 +29,7 @@ The name of the element (eg "button")
 The inner HTML for the element
 * `attributes`
 Any extra attributes to add (eg class, style)
-### `util.generateCSS: function(id, selector, name, css): returns string
+#### `util.generateCSS: function(id, selector, name, css): returns string`
 Generate the CSS required to style a DOM element
 * `id`
 The randomly generated HTML id
@@ -39,19 +39,19 @@ What type of CSS selector (eg ".", "#")
 The element name
 * `css`
 The actual css value (eg "background-color: red")
-## `generateCSSClass: function(id, name): returns string`
+#### `generateCSSClass: function(id, name): returns string`
 Generate a CSS class name
 * `id`
 The random HTML id
 * `name`
 The CSS class to select
-## `getElement: function(htmlId, elementName): returns htmlElement`
+#### `getElement: function(htmlId, elementName): returns htmlElement`
 Get a HTML element
 * `htmlId`
 The randomly generated HTML id
 * `elementName`
 The element to select
-## `generateWidgetActions: function(lockedAccess, alwaysPassword, ask, askText, actionYes, actionNo): returns string`
+#### `generateWidgetActions: function(lockedAccess, alwaysPassword, ask, askText, actionYes, actionNo): returns string`
 Generate the script for widget actions with locked, ask, etc actions.
 * `lockedAccess`: The locked access setting
 * `alwaysPassword`: The alwaysPassword setting
@@ -60,9 +60,9 @@ Generate the script for widget actions with locked, ask, etc actions.
 * `actionYes`: The actionYes callback
 * `actionNo`: The actionNo callback
 
-## Properties / Methods
+#### Properties / Methods
 The following are the properties / methods relevant to the widget functionality.
-### `style: object`
+##### `style: object`
 The default styling options for the widget. This effects how the widget is drawn on the dashbored
 * `heightMultiplier: number`
 Multiplies the default widget height
@@ -77,9 +77,9 @@ The maximum height for this widget
 * `maxHeight: number`
 The maximum height for this widget
 
-### `configHTML: string` (required)
+#### `configHTML: string` (required)
 The HTML to add to the configuration on the NodeRed flow. See [Node Properties](https://nodered.org/docs/creating-nodes/properties)
-### `configScript: object` (required)
+#### `configScript: object` (required)
 The scripts to be executed by the configuration on the NodeRed flow. See [Node Properties](https://nodered.org/docs/creating-nodes/properties)
 * `oneditprepare: string`
 Code to execute before the panel is opened.
@@ -90,39 +90,39 @@ Code to execute when the user hits the cancel button.
 * `reset: string`
 Code to execute when the user hits the reset configuration button. It is expected this will populate the options with the defaults
 
-### `defaultConfig: object` (required)
+#### `defaultConfig: object` (required)
 The default configuration settings for the widget. See [Node Properties](https://nodered.org/docs/creating-nodes/properties)
 
-### `config: object` (required)
+#### `config: object` (required)
 The object to store the current configuration settings in
 
-### `getDefaultValues: function(): returns object` (required)
+#### `getDefaultValues: function(): returns object` (required)
 Expected to return the default values
 
-### `setupWidget: function(config)` (required)
+#### `setupWidget: function(config)` (required)
 Sets up the widget, for example reading the configuration settings and populating this into the config object
 * `config: object`
 The config options specified in the NodeRed settings
 
-### `onClose: function()` (required)
+#### `onClose: function()` (required)
 When the node closes or redeploys
 
-### `onMessage: function(msg)` (required)
+#### `onMessage: function(msg)` (required)
 When a message is received from the dashbored
 * `msg: object` The msg coming from the dashbored
 
-### `onFlowMessage: function(msg)` (required)
+#### `onFlowMessage: function(msg)` (required)
 When a message is passed to the node from NodeRed
 * `msg: object` The msg coming from the NodeRed input
 
-### `generateCSS: function(htmlId): return string` (required)
+#### `generateCSS: function(htmlId): return string` (required)
 Generate and return the CSS for the widget.
 * `htmlId`
 The HTML id for the element (this is randomly generated and must use this id for example <htmlId>_button)
 
 _Hint: util.generateCSS(id, selector, name, css) can be used to generate the CSS_
 
-## `generateHTML: function(htmlId): return string` (required)
+#### `generateHTML: function(htmlId): return string` (required)
 Generate the HTML for the widget
 * `htmlId`
 The HTML id for the element (this is randomly generated and the widget must use this id for example <htmlId>_button)
@@ -131,7 +131,7 @@ _Hint: util.generateTag(id, tagName, name, innerHTML, attributes) can be used to
 
 _Hint: util.generateCSSClass(id, name) can be used to generate a class name which has been generated using util.generateCSS()_
 
-## `generateOnload: function(htmlId, lockedAccess, alwaysPassword, ask, askText): returns string` (Required)
+#### `generateOnload: function(htmlId, lockedAccess, alwaysPassword, ask, askText): returns string` (Required)
 Generate the script to execute when the dashbored is loaded. This can be used to setup onclick actions etc
 * `htmlId`
 The HTML id for the element
@@ -148,10 +148,10 @@ _Hint: util.getElement(htmlId, name) can be used to get an element_
 
 _Hint: util.generateWidgetAction(lockedAccess, alwaysPassword, ask, askText, yesCallback, noCallback) can be used to generate the widget action(s)_
 
-## `generateOnMsg: function(htmlId): returns string` (Required)
+#### `generateOnMsg: function(htmlId): returns string` (Required)
 Generate the script to execute when a message comes from NodeRed
 * `htmlId`
 The HTML id for the element
 
-## `generateScript: function(): returns string`
+#### `generateScript: function(): returns string`
 Generate any extra scripts to add to the document
