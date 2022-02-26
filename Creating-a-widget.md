@@ -33,3 +33,61 @@ Code to execute when the user hits the save button.
 Code to execute when the user hits the cancel button.
 * `reset: string`
 Code to execute when the user hits the reset configuration button. It is expected this will populate the options with the defaults
+
+### `defaultConfig: object` (required)
+The default configuration settings for the widget. See [Node Properties](https://nodered.org/docs/creating-nodes/properties)
+
+### `config: object` (required)
+The object to store the current configuration settings in
+
+### `getDefaultValues: function(): returns object` (required)
+Expected to return the default values
+
+### `setupWidget: function(config)` (required)
+Sets up the widget, for example reading the configuration settings and populating this into the config object
+* `config: object`
+The config options specified in the NodeRed settings
+
+### `onClose: function()` (required)
+When the node closes or redeploys
+
+### `onMessage: function(msg)` (required)
+When a message is received from the dashbored
+* `msg: object` The msg coming from the dashbored
+
+### `onFlowMessage: function(msg)` (required)
+When a message is passed to the node from NodeRed
+* `msg: object` The msg coming from the NodeRed input
+
+### `generateCSS: function(htmlId): return string` (required)
+Generate and return the CSS for the widget.
+* `htmlId`
+The HTML id for the element (this is randomly generated and must use this id for example <htmlId>_button)
+
+_Hint: util.generateCSS(id, selector, name, css) can be used to generate the CSS_
+
+## `generateHTML: function(htmlId): return string` (required)
+Generate the HTML for the widget
+* `htmlId`
+The HTML id for the element (this is randomly generated and the widget must use this id for example <htmlId>_button)
+
+_Hint: util.generateTag(id, tagName, name, innerHTML, attributes) can be used to generate the HTML_
+
+_Hint: util.generateCSSClass(id, name) can be used to generate a class name which has been generated using util.generateCSS()_
+
+## `generateOnload: function(htmlId, lockedAccess, alwaysPassword, ask, askText): returns string` (Required)
+Generate the script to execute when the dashbored is loaded. This can be used to setup onclick actions etc
+* `htmlId`
+The HTML id for the element
+* `lockedAccess`
+What locked access does the widget have (specified in the dashbored settings)
+* `alwaysPassword`
+What is the alwaysPassword value of the widget (specified in the dashbored settings)
+* `ask`
+What is the ask value of the widget (specified in the dashbored settings)
+* `askText`
+What is the askText value of the widget (specified in the dashbored settings)
+
+_Hint: util.getElement(htmlId, name) can be used to get an element_
+
+_Hint: util.generateWidgetAction(lockedAccess, alwaysPassword, ask, askText, yesCallback, noCallback) can be used to generate the widget action(s)_
