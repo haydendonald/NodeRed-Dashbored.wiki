@@ -20,6 +20,13 @@ It may be necessary to use `!important` on CSS attributes.
 
 # Widget Node
 The widget node accessible from the NodeRed flow.
+
+### Options
+* `Widget`: The widget this node is connected to
+* `Only output when a input is received`: Only send a message to the output if a message was sent to the input first
+* `When a set message is sent to the input output the set message`: Send set messages to the output if set from the input
+* `When another node sends get to the input output the get request here`: Send get requests from other widget node inputs here
+
 ### Input
 The input can take in the following message:
 ```
