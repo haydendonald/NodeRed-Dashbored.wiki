@@ -2,11 +2,21 @@
 Is a "website" served which contains pages, and widgets.
 
 ### Options
-* `headerImage`: The image "logo" to display in the header
-* `headerText`: The text to display in the header
-* `showClock`: Should the clock be shown in the header (`yes, no`)
-* `showWeather`: Should the weather information be shown in the header (`yes, no`)
-* `navMode`: Where should the navigation bar be generated. (`top, left, bottom`)
+* `Page`: Allows for easy creation of a page. Type in the name and icon (font-awesome v4) and it will be copied to the clipboard to add to the HTML field
+* `Widget`: Allows for easy generation of widgets. Select the widgets you wish to add and it will be copied to the clipboard to add to the HTML field
+* `HTML`: The HTML of the dashbored. Use the above page and widget helpers to generate the page
+* `CSS`: The CSS of the dashbored. The following can be used to access styling generated:
+   * (nothing)
+* `Server`: The server to add this dashbored to
+* `Path`: Where the dashbored will end up. `http://localhost:1880/<path>` Default is `http://localhost:1880/dashbored`
+* `Password`: The password for the dashbored. Must be numbers ONLY. Leave empty to disable
+* `Header Image`: The image "logo" to display in the header
+* `Header Title`: The text to display in the header
+* `Show Clock`: Should the clock be shown in the header
+* `Show Weather`: Should the weather information be shown in the header
+* `Navigation Bar Position`: Where should the navigation bar be generated.
+* `Widget Width`: The base widget width. The widget size will multiply this value
+* `Widget Height`: The base widget height. The widget size will multiply this value
 
 ### Widget
 Is an element that can be added to a dashbored or dashboreds which automatically generates itself on the dashbored.
