@@ -44,6 +44,20 @@ This node allows access to the dashbored in the flow
 * `Dashbored`: The dashbored
 
 ### Input
+The dashbored will respond to the following inputs
+```
+{
+    payload: {
+        id: id, //The id of the dashbored to effect (If not set will effect all)
+        action: action //The action to perform
+    }
+}
+```
+Actions are as follows:
+* `lock`: Lock the dashbored
+* `unlock`: Unlock the dashbored
+* `reload`: Force reload the dashbored
+
 
 ### Output
 The dashbored will output the following message
@@ -52,7 +66,6 @@ The dashbored will output the following message
     payload: {
         id: id, //The id of the dashbored
         event: event //The event
-        data: data //Any extra information?
     }
 }
 ```
