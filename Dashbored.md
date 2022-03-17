@@ -63,10 +63,10 @@ Actions are as follows:
 The dashbored will output the following message
 ```
 {
+    topic: "event", //The event
     payload: {
         id: id, //The id of the dashbored
-        event: event //The event
-        data: {} //Any data
+        sessionId: id //The session id
     }
 }
 ```
