@@ -2,7 +2,7 @@
 Is a "website" served which contains pages, and widgets.
 
 ### Options
-* `Page`: Allows for easy creation of a page. Type in the name and icon (font-awesome v4) and it will be copied to the clipboard to add to the HTML field
+* `Page`: Allows for easy creation of a page. Type in the name and icon [Font Awesome v4](https://fontawesome.com/v4/icons/) and it will be copied to the clipboard to add to the HTML field
 * `Widget`: Allows for easy generation of widgets. Select the widgets you wish to add and it will be copied to the clipboard to add to the HTML field
 * `HTML`: The HTML of the dashbored. Use the above page and widget helpers to generate the page
 * `CSS`: The CSS of the dashbored. The following can be used to access styling generated:
@@ -23,17 +23,17 @@ Is an element that can be added to a dashbored or dashboreds which automatically
 
 `<widget id=""></widget>`
 * `id`: the id of the widget node in NodeRed
-* `locked-access`: Should this be accessible if the dashbored is locked (`"yes", "no", "password"`) [Not implemented]
+* `locked-access`: Should this be accessible if the dashbored is locked (`"yes", "no", "password"`)
 * `always-password`: This will always ask for password regardless of the lock status (`"yes", "no"`)
-* `ask`: When clicked should it ask before proceeding (`"yes", "no"`) [Not implemented]
-* `ask-text`: The text displayed in the ask popup [Not implemented]
+* `ask`: When clicked should it ask before proceeding (`"yes", "no"`)
+* `ask-text`: The text displayed in the ask popup
 
 ### Page
 Is a page within a dashbored with a button on the navigation bar which contains widgets and other elements.
 
 `<page name="" icon=""></page>`
 * `name`: The name of the page, this is displayed in the navigation menu
-* `icon`: The icon of the page, this is also displayed in the navigation menu (Icons are from [Font Awesome v5](https://fontawesome.com/v5/search))
+* `icon`: The icon of the page, this is also displayed in the navigation menu (Icons are from [Font Awesome v4](https://fontawesome.com/v4/icons/))
 * `navigation-visibility`: Should this be visible in the navigation menu (`"yes", "no"`)
 * `locked-access`: Should this be accessible if the dashbored is locked (`"yes", "no", "password"`)
 * `always-password`: This will always ask for password regardless of the lock status (`"yes", "no"`)
