@@ -36,3 +36,26 @@ Is a page within a dashbored with a button on the navigation bar which contains 
 * `navigation-visibility`: Should this be visible in the navigation menu (`"yes", "no"`)
 * `locked-access`: Should this be accessible if the dashbored is locked (`"yes", "no", "password"`)
 * `always-password`: This will always ask for password regardless of the lock status (`"yes", "no"`)
+
+# The Dashbored Node
+This node allows access to the dashbored in the flow
+
+### Options
+* `Dashbored`: The dashbored
+
+### Input
+
+### Output
+The dashbored will output the following message
+```
+{
+    payload: {
+        id: id, //The id of the dashbored
+        event: event //The event
+        data: data //Any extra information?
+    }
+}
+```
+Events are as follows:
+* `unlock`: A dashbored was unlocked
+* `lock`: A dashbored was locked
