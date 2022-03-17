@@ -1,3 +1,23 @@
+# Widget
+The widget is a "card" which appears on the dashbored.
+
+### Options
+* `Name`: The name of the widget
+* `Server`: The dashbored server to add this widget to
+* `Type`: What type of widget is this? See [Types]() for more information
+* `Size`: The size of the widget (This is a multiple of the dashbored widget sizing, some types may not allow resizing)
+* `Title`: The text shown above the widget (Leave empty to disable)
+* `Restore state on deploy`: Should the stored state be saved for deploys?
+* `CSS`: The CSS for the widget. The following can be used to access styling for the widget container:
+   * `#widget`: The outer container for the widget
+   * `#title`: The title of the widget
+   * `#content`: The widget content
+
+The rest of the options are specific to the type.
+
+It may be necessary to use `!important` on CSS attributes.
+
+
 # Widget Node
 The widget node accessible from the NodeRed flow.
 ### Input
