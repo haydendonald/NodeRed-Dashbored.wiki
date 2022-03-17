@@ -5,8 +5,7 @@ Is a "website" served which contains pages, and widgets.
 * `Page`: Allows for easy creation of a page. Type in the name and icon [Font Awesome v4](https://fontawesome.com/v4/icons/) and it will be copied to the clipboard to add to the HTML field
 * `Widget`: Allows for easy generation of widgets. Select the widgets you wish to add and it will be copied to the clipboard to add to the HTML field
 * `HTML`: The HTML of the dashbored. Use the above page and widget helpers to generate the page
-* `CSS`: The CSS of the dashbored. The following can be used to access styling generated:
-   * (nothing)
+* `CSS`: The CSS of the dashbored. Some tags are added by default, however you can override CSS by looking at each element using your browser's inspector
 * `Server`: The server to add this dashbored to
 * `Path`: Where the dashbored will end up. `http://localhost:1880/<path>` Default is `http://localhost:1880/dashbored`
 * `Password`: The password for the dashbored. Must be numbers ONLY. Leave empty to disable
