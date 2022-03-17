@@ -72,3 +72,4 @@ The dashbored will output the following message
 Events are as follows:
 * `unlock`: A dashbored was unlocked
 * `lock`: A dashbored was locked
+* `session`: A new session was created
