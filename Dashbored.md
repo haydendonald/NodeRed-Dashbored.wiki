@@ -66,6 +66,7 @@ The dashbored will output the following message
     payload: {
         id: id, //The id of the dashbored
         event: event //The event
+        data: {} //Any data
     }
 }
 ```
