@@ -1,3 +1,5 @@
+## Outdated
+
 The following guide will explain how to build a widget for the NodeRed Dashbored project.
 
 # General Knowledge
