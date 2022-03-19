@@ -13,6 +13,7 @@ Is a "website" served which contains pages, and widgets.
 * `Header Title`: The text to display in the header
 * `Show Clock`: Should the clock be shown in the header
 * `Show Weather`: Should the weather information be shown in the header
+* `Show Lock Button`: Always show the unlock/lock button
 * `Navigation Bar Position`: Where should the navigation bar be generated.
 * `Widget Width`: The base widget width. The widget size will multiply this value
 * `Widget Height`: The base widget height. The widget size will multiply this value
