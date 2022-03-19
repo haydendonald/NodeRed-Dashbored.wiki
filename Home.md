@@ -1,4 +1,4 @@
-# Nodes
+# The Dashbored Project
 This project contains the following basic nodes:
 ### [Dashbored](https://github.com/haydendonald/NodeRed-Dashbored/wiki/dashbored)
 Each dashbored which are accessible at `nodered:1880/<dashbored>`
