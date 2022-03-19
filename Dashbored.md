@@ -14,9 +14,13 @@ Is a "website" served which contains pages, and widgets.
 * `Show Clock`: Should the clock be shown in the header
 * `Show Weather`: Should the weather information be shown in the header
 * `Show Lock Button`: Always show the unlock/lock button
+* `Show header`: Should the header be visible
+* `Show navigation`: Should the navigation bar be visibile
 * `Navigation Bar Position`: Where should the navigation bar be generated.
 * `Widget Width`: The base widget width. The widget size will multiply this value
 * `Widget Height`: The base widget height. The widget size will multiply this value
+* `Header Size`: The size of the header
+* `Navigation Size`: The size of the navigation bar
 
 ### Widget
 Is an element that can be added to a dashbored or dashboreds which automatically generates itself on the dashbored.
