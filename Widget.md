@@ -4,7 +4,7 @@ The widget is a "card" which appears on the dashbored.
 ### Options
 * `Name`: The name of the widget
 * `Server`: The dashbored server to add this widget to
-* `Type`: What type of widget is this? See [Types]() for more information
+* `Type`: What type of widget is this? See [Types](https://github.com/haydendonald/NodeRed-Dashbored/wiki/Widget-Types) for more information
 * `Size`: The size of the widget (This is a multiple of the dashbored widget sizing, some types may not allow resizing)
 * `Title`: The text shown above the widget (Leave empty to disable)
 * `Restore state on deploy`: Should the stored state be saved for deploys?
