@@ -24,6 +24,7 @@ Is a "website" served which contains pages, and widgets.
 
 ### Widget
 Is an element that can be added to a dashbored or dashboreds which automatically generates itself on the dashbored.
+See [Widget Types](https://github.com/haydendonald/NodeRed-Dashbored/wiki/Widget-Types) for available types.
 
 `<widget id=""></widget>`
 * `id`: the id of the widget node in NodeRed
