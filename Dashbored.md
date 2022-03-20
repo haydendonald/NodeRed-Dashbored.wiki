@@ -80,3 +80,4 @@ Events are as follows:
 * `unlock`: A dashbored was unlocked
 * `lock`: A dashbored was locked
 * `session`: A new session was created
+* `widget`: The raw message from a widget
