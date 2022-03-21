@@ -85,6 +85,15 @@ Events are as follows:
 # CSS Classes
 Below are some CSS classes can be used to change aspects of the dashbored look
 * `.background`: The background color
-
+* `.bgRed`: The red background color
+* `.bgGreen`: The green background color
+* `.bgBlue`: The blue background color
+* `.bgYellow`: The yellow background color
+* `button`: The default button style
+* `#header`: The header
+* `#nav`: The navigation bar
+* `#message`: The message popup
+* `#ask`: The are you sure dialog
+* `#loader`: The loading animation
 
 
