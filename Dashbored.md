@@ -81,3 +81,10 @@ Events are as follows:
 * `lock`: A dashbored was locked
 * `session`: A new session was created
 * `other`: The raw message from a widget or something else, can be useful for accessing custom widgets etc
+
+# CSS Classes
+Below are some CSS classes can be used to change aspects of the dashbored look
+* `.background`: The background color
+
+
+
