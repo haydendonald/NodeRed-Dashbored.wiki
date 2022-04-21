@@ -31,6 +31,15 @@ _Note: The ids must include the widget name in the format node-config-input-<WID
 </div>
 ```
 
+4. Setup the main functions for the dashbored project. (* = required)
+* `getDefaultValues*: function(): returns object`: Returns the default values as a JSON object
+* `getValues*: function(): returns object`: Returns the current values as a JSON object
+* `setupWidget*: function(config)`: Is called to setup the widget passing the config options
+* `onClose*: function()`: Is called when nodered redeploys or closes. Any cleanup can be done here.
+
+
+
+
 ## Useful Methods
 #### `sendToFlow: function(msg)`
 Can be called to send a message to the NodeRed flow
@@ -122,16 +131,7 @@ The default configuration settings for the widget. See [Node Properties](https:/
 #### `config: object` (required)
 The object to store the current configuration settings in
 
-#### `getDefaultValues: function(): returns object` (required)
-Expected to return the default values
 
-#### `setupWidget: function(config)` (required)
-Sets up the widget, for example reading the configuration settings and populating this into the config object
-* `config: object`
-The config options specified in the NodeRed settings
-
-#### `onClose: function()` (required)
-When the node closes or redeploys
 
 #### `onMessage: function(msg)` (required)
 When a message is received from the dashbored
