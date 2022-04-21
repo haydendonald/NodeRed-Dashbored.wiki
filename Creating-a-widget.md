@@ -36,8 +36,14 @@ _Note: The ids must include the widget name in the format node-config-input-<WID
 * `getValues*: function(): returns object`: Returns the current values as a JSON object
 * `setupWidget*: function(config)`: Is called to setup the widget passing the config options
 * `onClose*: function()`: Is called when nodered redeploys or closes. Any cleanup can be done here.
+* `onMessage*: function(msg)`: Is called when a message comes from the dashbored.
+* `onFlowMessage*: function(msg)`: Is called when a message comes from the node red flow.
 
-
+5. Setup the generation for the dashbored UI (* = required)
+* `generateCSS*: function(): returns string`: Expects the CSS for the widget to be returned as a string (will replace any class names with a unique identifier.
+* `generateHTML*: function(htmlId): returns string`: Expects the HTML for the widget to be returned as a string
+* `generateOnload*: function(): returns string`: Expects a script to be returned that will be executed when the dashbored loads in. Events should be set here.
+* `generateOnMsg*: function(): returns string`: Expects a script to be returned that will be executed when a message comes in to the dashbored from nodered. You can update UI elements here for example.
 
 
 ## Useful Methods
