@@ -19,7 +19,8 @@ The following guide will explain how to build a widget for the NodeRed Dashbored
 * `maxHeight` If your widget needs a maximum height it can be set here.
 
 3. Define the node red editor scripts. These will define how your widget's configuration is generated in the nodered editor. (* = required)
-* `generateConfigHTML*` is expected to return a HTML string with the elements to be shown in the editor see 
+* `generateConfigHTML*` is expected to return a HTML string with the elements to be shown in the editor see [Node Properties](https://nodered.org/docs/creating-nodes/properties) for more information.
+* `generateConfigScript*` is expected to return an object containing the scripts that will be run by the nodered editor. See [Node Properties](https://nodered.org/docs/creating-nodes/properties) for more information. The following are required `oneditprepare`, `oneditsave`, `oneditcancel`, `reset`.
 
 ## Useful Methods
 #### `sendToFlow: function(msg)`
