@@ -21,6 +21,15 @@ The following guide will explain how to build a widget for the NodeRed Dashbored
 3. Define the node red editor scripts. These will define how your widget's configuration is generated in the nodered editor. (* = required)
 * `generateConfigHTML*` is expected to return a HTML string with the elements to be shown in the editor see [Node Properties](https://nodered.org/docs/creating-nodes/properties) for more information.
 * `generateConfigScript*` is expected to return an object containing the scripts that will be run by the nodered editor. See [Node Properties](https://nodered.org/docs/creating-nodes/properties) for more information. The following are required `oneditprepare`, `oneditsave`, `oneditcancel`, `reset`.
+* `defaultConfig` is an object containing the default values for the widget see [Node Properties](https://nodered.org/docs/creating-nodes/properties) for more information.
+
+_Note: The ids must include the widget name in the format node-config-input-<WIDGETNAME>-<CONFIGNAME> otherwise the values may not be set correctly. For example:_
+```
+<div class="form-row">
+  <label for="config-input-toggleButton-text">Text</label>
+  <input type="text" id="node-config-input-toggleButton-text" placeholder="Text">
+</div>
+```
 
 ## Useful Methods
 #### `sendToFlow: function(msg)`
