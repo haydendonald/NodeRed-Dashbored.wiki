@@ -1,10 +1,22 @@
-## Outdated
-
 The following guide will explain how to build a widget for the NodeRed Dashbored project.
 
 # General Knowledge
 * Each widget is contained within a node module in the `widgets` folder.
 * To include a widget in the project it needs to be added to the `widgets/widgets.js` file with the correct structure specified below.
+
+## Basic Instructions
+1. To start it is best to duplicate an existing widget. The toggle button is a good starting point and can be found [here](https://github.com/haydendonald/NodeRed-Dashbored/blob/main/widgets/toggleButton.js)
+2. Set the parameters for your widget (* = required):
+* `widgetType*` The unique widget type identifier
+* `version*` The version of the widget
+* `label*` The name of the widget visible to the user from the nodered editor
+* `description*` The description of what the widget will do
+* `widthMultiplier*` If your widget needs to be larger than the normal widget size it can be multiplied using this value (Default is 1).
+* `heightMultiplier*` If your widget needs to be larger than the normal widget size it can be multiplied using this value (Default is 1).
+* `minWidth` If your widget needs a minimum width it can be set here.
+* `minHeight` If your widget needs a minimum height it can be set here.
+* `maxWidth` If your widget needs a maximum width it can be set here.
+* `maxHeight` If your widget needs a maximum height it can be set here.
 
 ## Useful Methods
 #### `sendToFlow: function(msg)`
