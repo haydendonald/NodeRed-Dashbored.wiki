@@ -51,18 +51,30 @@ _There are utility functions which makes the generation with unique identifiers 
 6. Understand the [utility methods](https://github.com/haydendonald/NodeRed-Dashbored/wiki/Utility-Methods) and methods listed below.
 
 ## Useful Methods
-#### `sendToFlow: function(msg)`
+#### `sendToFlow: function(msg, messageType, get, sessionId, nodeId)`
 Can be called to send a message to the NodeRed flow
-#### `sendToDashbored: function(id, payload)`
+#### `sendToDashbored: function(id, sessionId, payload)`
 Can be called to send a message to the dashbored
 * `id`
 The node id to send the message to (can use node.id)
 * `payload`
 The message object to send
+#### `setValues: function(values)`
+Sets many values
 #### `setValue: function(name, value)`
 Set a value
 #### `getValue: function(name): returns value`
 Get a value
+#### `getFlowValue: function(names)`
+Requests flow values.
+#### `sendStatusToFlow: function(type, sessionId, nodeId)`
+Send the current status(s) to the flow
+#### `sendStatusChangesToFlow: function(sessionId, changes, nodeId)`
+Sends a status update to the flow
+#### `addN: function(names)`
+Requests flow values.
+
+
 #### `util.generateTag: function(id, tagName, name, innerHTML, attributes): returns string`
 Generate the HTML required for a DOM element
 * `id`
