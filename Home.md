@@ -1,7 +1,7 @@
 # The Dashbored Project
 This project contains the following basic nodes:
-### [Dashbored](https://github.com/haydendonald/NodeRed-Dashbored/wiki/dashbored)
-Each dashbored which are accessible at `nodered:1880/<dashbored>`
+### [Creating a widget](https://github.com/haydendonald/NodeRed-Dashbored/wiki/Creating-a-widget)
+See how to contribute to the project and create your own widget
 ### [Server](https://github.com/haydendonald/NodeRed-Dashbored/wiki/server)
 The web server node that serves the dashboreds and provides some global options such as weather information.
 ### [Widget](https://github.com/haydendonald/NodeRed-Dashbored/wiki/widget)
